@@ -726,9 +726,8 @@
           p:not(last-child) {
             margin-bottom: 6px;
           }
-        }
-      </style>
-      <img src="https://alphaclick.click/system/loader.svg" alt="logo" />
+        }</style
+      ><img src="https://alphaclick.click/system/loader.svg" alt="logo" />
     </div>
   </header>
   <div
@@ -776,7 +775,33 @@
               class="wheel-big-text wheel-text"
               style="color: #fbd84d !important; margin: 0 0 6px 0 !important"
             >
-              200
+              +2
+            </p>
+            <p
+              class="wheel-small-text wheel-text"
+              style="color: #fff !important; margin: 0 !important"
+            >
+              Spins
+            </p>
+          </div>
+        </div>
+        <div class="wheel-seg">
+          <div class="wheel-text-wrapper adopt">
+            <p
+              class="wheel-empty-text wheel-text"
+              style="color: #7ccc33 !important; margin: 0 0 6px 0 !important"
+            >
+              Nochmal
+            </p>
+          </div>
+        </div>
+        <div class="wheel-seg">
+          <div class="wheel-text-wrapper adopt">
+            <p
+              class="wheel-big-text wheel-text"
+              style="color: #fbd84d !important; margin: 0 0 6px 0 !important"
+            >
+              300
             </p>
             <p
               class="wheel-small-text wheel-text"
@@ -792,7 +817,7 @@
               class="wheel-empty-text wheel-text"
               style="color: #7ccc33 !important; margin: 0 !important"
             >
-              NO BONUS
+              Leer
             </p>
           </div>
         </div>
@@ -802,38 +827,13 @@
               class="wheel-big-text wheel-text"
               style="color: #fbd84d !important; margin: 0 0 6px 0 !important"
             >
-              C$900
+              +2
             </p>
             <p
               class="wheel-small-text wheel-text"
               style="color: #fff !important; margin: 0 !important"
             >
-            </p>
-          </div>
-        </div>
-        <div class="wheel-seg">
-          <div class="wheel-text-wrapper adopt">
-            <p
-              class="wheel-big-text wheel-text"
-              style="color: #fbd84d !important; margin: 0 0 6px 0 !important"
-            >
-              125
-            </p>
-            <p
-              class="wheel-small-text wheel-text"
-              style="color: #fff !important; margin: 0 !important"
-            >
-              FS
-            </p>
-          </div>
-        </div>
-        <div class="wheel-seg">
-          <div class="wheel-text-wrapper adopt">
-            <p
-              class="wheel-big-text wheel-text"
-              style="color: #fbd84d !important; margin: 0 0 6px 0 !important"
-            >
-              C$500
+              Spins
             </p>
           </div>
         </div>
@@ -843,7 +843,7 @@
               class="wheel-empty-text wheel-text"
               style="color: #7ccc33 !important; margin: 0 !important"
             >
-              TRY AGAIN
+              Nochmal
             </p>
           </div>
         </div>
@@ -853,23 +853,23 @@
               class="wheel-big-text wheel-text"
               style="color: #fbd84d !important; margin: 0 0 6px 0 !important"
             >
-              275
+              BIS ZU
             </p>
             <p
               class="wheel-small-text wheel-text"
               style="color: #fff !important; margin: 0 !important"
             >
-              FS
+              3.000€
             </p>
           </div>
         </div>
         <div class="wheel-seg">
           <div class="wheel-text-wrapper adopt">
             <p
-              class="wheel-big-text wheel-text"
-              style="color: #fbd84d !important; margin: 0 0 6px 0 !important"
+              class="wheel-empty-text wheel-text"
+              style="color: #7ccc33 !important; margin: 0 !important"
             >
-              C$250
+              Leer
             </p>
           </div>
         </div>
@@ -894,36 +894,20 @@
             left: 50%;
           }
 
-          .wheel-seg:nth-child(1) {
-            background: linear-gradient(180deg, #632F8B 0%, #A341B2 40%, #2A2052 100%);
+          .wheel-seg:nth-child(odd) {
+            background: linear-gradient(
+              0deg,
+              rgb(0, 169, 0) 23%,
+              rgb(0, 110, 0) 74%
+            );
           }
 
-          .wheel-seg:nth-child(2) {
-            background: linear-gradient(180deg, #A341B2 0%, #632F8B 40%, #2A2052 100%);
-          }
-
-          .wheel-seg:nth-child(3) {
-            background: linear-gradient(180deg, #632F8B 0%, #A341B2 40%, #2A2052 100%);
-          }
-
-          .wheel-seg:nth-child(4) {
-            background: linear-gradient(180deg, #A341B2 0%, #632F8B 40%, #2A2052 100%);
-          }
-
-          .wheel-seg:nth-child(5) {
-            background: linear-gradient(180deg, #632F8B 0%, #A341B2 40%, #2A2052 100%);
-          }
-
-          .wheel-seg:nth-child(6) {
-            background: linear-gradient(180deg, #A341B2 0%, #632F8B 40%, #2A2052 100%);
-          }
-
-          .wheel-seg:nth-child(7) {
-            background: linear-gradient(180deg, #632F8B 0%, #A341B2 40%, #2A2052 100%);
-          }
-
-          .wheel-seg:nth-child(8) {
-            background: linear-gradient(180deg, #A341B2 0%, #632F8B 40%, #2A2052 100%);
+          .wheel-seg:nth-child(even) {
+            background: linear-gradient(
+              0deg,
+              rgb(0, 169, 0) 23%,
+              rgb(1, 87, 1) 74%
+            );
           }
 
           .wheel-seg:nth-child(1) {

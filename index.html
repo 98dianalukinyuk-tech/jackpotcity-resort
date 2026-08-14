@@ -159,6 +159,20 @@
       .visual img{transition:none}
     }
   </style>
+  <script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18073141068/6K4ACPjFrt4cEMz--KlD',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
 </head>
 <body>
   <div class="progress" aria-hidden="true"></div>

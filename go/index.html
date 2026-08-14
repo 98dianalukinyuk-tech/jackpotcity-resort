@@ -315,7 +315,7 @@
         t.wheel_retry;
     if (wheelSegs[3])
       wheelSegs[3].querySelector(".wheel-empty-text").textContent =
-        t.wheel_empty;
+        "NO BONUS";
     if (wheelSegs[4])
       wheelSegs[4].querySelector(".wheel-small-text").textContent =
         t.wheel_plus_spins;
@@ -324,7 +324,7 @@
         t.wheel_retry;
     if (wheelSegs[7])
       wheelSegs[7].querySelector(".wheel-empty-text").textContent =
-        t.wheel_empty;
+        "NO BONUS";
 
     if (offerTitle) offerTitle.textContent = t.main_title;
     if (offerText) {
@@ -817,7 +817,7 @@
               class="wheel-empty-text wheel-text"
               style="color: #7ccc33 !important; margin: 0 !important"
             >
-              Leer
+              NO BONUS
             </p>
           </div>
         </div>
@@ -869,7 +869,7 @@
               class="wheel-empty-text wheel-text"
               style="color: #7ccc33 !important; margin: 0 !important"
             >
-              Leer
+              NO BONUS
             </p>
           </div>
         </div>
@@ -897,16 +897,20 @@
           .wheel-seg:nth-child(odd) {
             background: linear-gradient(
               0deg,
-              rgb(0, 169, 0) 23%,
-              rgb(0, 110, 0) 74%
+              #a341b2 0%,
+              #2a2052 38%,
+              #2a2052 58%,
+              #632f8b 100%
             );
           }
 
           .wheel-seg:nth-child(even) {
             background: linear-gradient(
               0deg,
-              rgb(0, 169, 0) 23%,
-              rgb(1, 87, 1) 74%
+              #632f8b 0%,
+              #2a2052 38%,
+              #2a2052 58%,
+              #a341b2 100%
             );
           }
 
